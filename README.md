@@ -1,20 +1,30 @@
 # Capstone---Cryptography
 Chaos theory and coding theory introduced to a high-level encryption.
 
-10/12 This has very quickly begun kicking my butt.
+DEMO NOTES AND CLI COMMANDS:
 
-10/18 Why did I do this to myself
+python codecrypto_demo.py --pause (Basic demonstration for single window first iteration)
+--scene (1-6) can also be used for specific parts of the demo
 
-10/20 Bro.
+python chat.py keygen kreider
+python chat.py keygen lapke
+python chat.py sharedkey ours
 
-10/29 GOD FORBID A BOY WANT TO BE UNIQUE
+python compare_suites.py --pause
+(Testing for parameters in regards to logistic map)
 
-11/3 TEN HOUR SIN ONE DAY FOR WHATTTT JUST TO PROVE MYSELF WRONG AND MY SCOPE IS COOKED TO REDO ALL OF IT???? FAHHHHHHHHH
+FINAL Demonstration, Three Terminal Windows Required:
 
-11/10 my will to live left years ago now im just left with broken ciphers, modern ones mogging me and a crap ton of work
+In a DIFFERENT WINDOW EACH TIME, IN ORDER:
+python chat.py listen --id lapke.key --peer kreider.pub --port 9000 --name Lapke --peer-name Kreider
+python almalag.py --listen 9001 --target 9000
+python chat.py connect --id kreider.key --peer lapke.pub --port 9001 --name Kreider --peer-name Lapke
 
-11/12 hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh
-
+Live attacks that can be used for three terminal demo:
+passive, flip (x) where x is a random number you choose, forge, replay, drop, swap (x) (y) (z) (swap text at position x stating y with your choice of text, z)
+noise (x) where x is decimal version of a percentage for flipping bits in probability, burst (x) where x is a random number of your choosing, quit
+Also: python network_demo.py --pause
+ALSO: Add "--mitm" to Almalag's command at the end to engage in man in the middle instead
 
 
 Collection of some of my sources:
